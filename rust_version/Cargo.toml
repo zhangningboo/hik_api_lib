@@ -1,0 +1,21 @@
+[package]
+name = "HttpUtil"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[[bin]]
+name = "HttpUtilTest"
+path = "src/bin/http_util_test.rs"
+
+[dependencies]
+base64 = "0.22"
+hmac = "0.12"
+libc = "0.2"
+md5 = "0.7"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
+sha2 = "0.10"
+url = "2.5"
+uuid = { version = "1.7", features = ["v4"] }
